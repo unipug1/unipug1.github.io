@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang = "en">
+    
+
+<head> 
+    <title>Hobbies</title> 
+    <!-- linking to external stylesheet for custom styles-->
+    <link href="css/style.css" type="text/css" rel="stylesheet">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+
+<body class="hobbies-body">
+    <!-- hobbies page header -->
+    <header>
+        <h1 class="logo">Sze Yee</h1>
+
+        <nav class="navbar">
+            <a href="index.html">Home</a>
+            <a href="aboutme.html">About Me</a>
+            <a href="education.html">Education</a>
+            <a href="hobbies.html" class="active">Hobbies</a>
+        </nav>
+    </header>
+
+    <!-- main content for hobbies page -->
+    <main class="hobbies-main">
+        <!-- first hobby section -->
+        <section class="first-hobby">
+            <!-- details of first hobby with hyperlink to instagram account-->
+            <h2 id="firsthobby">Crochet</h2>
+            <div class="first-hobby-content">
+                <div class="first-hobby-text">
+                    <p>I was inspired to start crocheting in 2023 when I saw my friend crocheting hand-made keychains. Crochet helps me to relieve my stress and express my creativity. To check out more works, visit my crochet instagram: <a href="https://www.instagram.com/crochet4fans/" target="_blank">@crochet4fans</a></p>
+                </div>
+                <article class="first-hobby-photos">
+                    <h3>My works:</h3>
+                    <!-- images of crocheted works with alt,title and height attributes -->
+                    <img src="images/jettcrochet.jpg" height="200" alt="Jett (Valorant)" title="Jett">
+                    <img src="images/candycanecrochet.jpg" height="200" alt="Jelly Cat Candy Cane" title="Candy Cane">
+                    <img src="images/penguinscrochet.jpg" height="200" alt="Penguins" title="The 3 Penguins">
+                </article>
+            </div>
+        </section>
+
+        <!-- second hobby section -->
+        <section class="second-hobby">
+            <!-- details of second hobby -->
+            <h2 id="secondhobby">Solving Rubik's Cube</h2>
+            <div class="second-hobby-content">
+                <div class="second-hobby-text">
+                    <p>I started learning how to solve the Rubik's Cube from my friend when I saw him solving it with ease. Ever since then, I have solved the 2x2, 3x3, 4x4 and the mirror cube. Solving the cubes helps me to improve my problem-solving and critcial thinking skills.</p>
+                </div>
+                <article>
+                    <h3>Want to learn how to solve a Rubik's Cube?</h3>
+                    <!-- image of rubik's cube with usemap attribute -->
+                    <figure>
+                        <img src="images/cube.jpg" alt="Rubik's Cube" usemap="#rubikscube">
+                        <figcaption>Click on the layers to learn how to solve them!</figcaption>
+                    </figure>
+                    <map name="rubikscube">
+                        <!-- created clickable areas with shape, coords, alt,  target, href & title attributes -->
+                        <area shape="rect" coords="7,191,274,273" alt="first layer" target="_blank" href="https://www.youtube.com/embed/-H6IdI_5RlU" title="first layer">
+                        <area shape="rect" coords="10,97,276,185" alt="second layer" target="_blank" href="https://www.youtube.com/embed/JLrxTW8poOg" title="second layer">
+                        <area shape="rect" coords="11,6,280,89" alt="third layer" target="_blank" href="https://www.youtube.com/embed/637mYMLUf8s" title="third layer">
+                    </map>
+                </article>
+            </div>
+        </section>
+
+        <!-- third hobby section -->
+        <section class="third-hobby">
+            <!-- details of third hobby -->
+            <h2 id="thirdhobby">Playing Video Games</h2>
+            <div class="third-hobby-content">
+                <div class="third-hobby-text">
+                    <p>I enjoy playing a variety of video games such as Roblox, Valorant and those from the Pokemon series. I love to shiny hunt in the pokemon games as a sidequest. Through playing video games, I am not only able to destress, but also make new friends and widen my social circle.</p>
+                </div>
+                <div class="third-hobby-video">
+                    <!-- embedding a YT video, with for pokemon violet shiny hunting with width, height attributes -->
+                    <iframe src="https://www.youtube.com/embed/sx40ZsoUfiQ" title ="Pokemon Violet (Shiny Hunting)"></iframe>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <aside>
+        <!-- sidebar using dropdown menu -->
+        <details>
+            <summary>Content</summary>
+            <ul>
+                <!-- jump to different sections using id -->
+                <li><a href="#firsthobby">Crochet</a></li>
+                <li><a href="#secondhobby">Solving Rubik's Cube</a></li>
+                <li><a href="#thirdhobby">Playing Video Games</a></li>
+            </ul>
+        </details>
+    </aside>
+
+    <footer>
+        <!-- footer for education page with social links & internal hyperlinks to about me & hobbies page -->
+        <a href="https://www.instagram.com/sz3y33/" target="_blank" class="social-icon">
+            <!-- instagram icon from flaticon with height, alt, title attributes -->
+            <img src="images/instagram.png" height="30"
+            alt="insta icon" title="insta">
+        </a>
+        <a href="mailto:wongszeyee2008@gmail.com" class="social-icon">
+            <!-- gmail icon from flaticon with height, alt, title attributes -->
+            <img src="images/gmail_icon.png" height="30"
+            alt="gmail icon" title="gmail">
+        </a>
+        <p>&copy;2025 Sze Yee (资颐) Portfolio</p>
+    </footer>
+
+</body>
+</html>

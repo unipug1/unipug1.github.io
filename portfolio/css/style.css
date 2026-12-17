@@ -1,0 +1,539 @@
+/* nunito-sans font family from dafont.com */
+@font-face {
+    font-family: "Nunito Sans";
+    src: url('../fonts/NunitoSans_10pt-Regular.ttf') format("truetype");
+    font-weight: 400;
+}
+
+@font-face {
+    font-family: "Nunito Sans";
+    src: url('../fonts/NunitoSans_10pt-Bold.ttf') format("truetype");
+    font-weight: 700;
+}
+
+@font-face {
+    font-family: "Nunito Sans";
+    src: url('../fonts/NunitoSans_10pt-SemiBold.ttf') format("truetype");
+    font-weight: 600;
+}
+
+* {
+    margin: 0; /* all margins: 0 */
+    padding: 0; /* all padding: 0 */
+    box-sizing: border-box; /* include padding and border within element total width and height */
+    text-decoration: none; /* no text underline */
+    font-family: 'Nunito Sans', sans-serif; /* primary font: nunito sans, fallback to sans-serif */
+}
+
+body {
+    width: 100%; /* adjust width to be 100% of viewport */
+    height: 100vh; /* set height to 100% of viewport height */
+    background-color: #F1EFEC;
+}
+
+header {
+    width: 100%; /* adjust width to be 100% of its container */
+    padding: 1rem 9%; /* top and bottom padding: 1rem, left and right padding: 9% */
+    display: flex; /* uses flexbox */
+    justify-content: space-between; /* distribute space evenly between items */
+    align-items: center; /* vertically center items within header */
+    background-image: url("../images/background.png"); /* background image "moroccan flowers" from subtle patterns by toptal */ 
+    background-size: auto; 
+    background-position: center center; /* center background img horizontally and vertically */
+    background-repeat: repeat; /* repeat background img */
+}
+
+h1 {
+    color: #030303;
+    font-size: 2.2em;
+    font-weight: 700;
+}
+
+h2, summary {
+    color: #123458;
+    text-align: center; /* align text to center */
+    font-size: 1.8em;
+    font-weight: 600;
+    margin-bottom: 20px; /* add space (20px) below element */
+}
+
+h3 {
+    color: #030303;
+    font-size: 1.5em;
+    font-weight: 400;
+}
+
+p, li, figcaption{
+    color: #030303;
+    font-size: 1.2em;
+    font-weight: 400;
+}
+
+figcaption {
+    text-align: center;
+}
+
+.logo {
+    font-size: 3em;
+    color: black;
+    font-weight: 700;
+}
+
+.navbar a {
+    font-size: 1.2em;
+    color: black;
+    font-weight: 400;
+    margin-left: 4em; /* add space (4em) to the left of element */
+    border-bottom: 3px solid transparent; /* create invisible, 3px bottom border */
+}
+
+.navbar a.active, .navbar a:hover {
+    color: #003d45;
+    border-bottom: 3px solid #444444; /* change invisible to grey */
+}
+
+.home {
+    display: flex; 
+    justify-content: center; /* cause item to be at center at horizontal axis */
+    align-items: center; /* cause item to be at center of vertical axis */
+}
+
+.home-content {
+    margin-left: 50px; 
+    display: flex; 
+    flex-wrap: wrap; /* cause items to wrap onto next line if there's insufficient space */
+}
+
+.home .home-content h2, .home-content h3 {
+    flex: 100%; /* take 100% */
+}
+
+.home-content h2 {
+    color: #030303;
+    text-align: left; /* align text to left */
+    font-size: 2.2em;
+    font-weight: 700;
+}
+
+.home-content h3 {
+    margin-bottom: 10px;
+}
+
+.home-img{
+    max-width: 100%; /* prevent container from exceeding width of parent */
+    margin: 60px; /* all margins: 60px */
+}
+
+.home a {
+    color: #003d45;
+}
+
+/* sidebar */
+aside {
+    flex: 1; /* 1 out of (3+1) */
+    margin-top: 80px;
+}
+
+aside ul {
+    list-style-type: none; /* remove bullet points from list */
+    text-align: center;
+    padding: 10px; /* all padding: 10px */
+}
+
+.aboutme-body, .education-body, .hobbies-body {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.aboutme-main, .education-main, .hobbies-main {
+    flex: 3; /* 3 out of (3+1) */
+}
+
+footer {
+    flex: 100%;
+    margin: 0px 80px 20px 120px; /* top: 0px, right: 80px, bottom: 20px, left: 120px */
+}
+
+/* about me */
+.intro {
+    margin: 80px 80px 20px 120px;
+}
+
+.intro-content, .inspiration-content, .fam-friends-content {
+    display: flex;
+    align-items: flex-start; /* align items to top edge of container */
+}
+
+.intro-text {
+    display: flex;
+    flex-direction: column; /* stack items vertically from top to bottom */
+}
+
+.intro h3 {
+    font-weight: 700;
+    font-size: 2.2em;
+}
+
+.intro img {
+    margin-left: 50px;
+    max-width: 100%; /* makes image smaller to fit within parent but does not go beyond original size */
+}
+
+.inspiration, .fam-friends, .s-and-si{
+    margin: 0px 80px 20px 120px;
+}
+
+.inspiration p {
+    margin-left: 50px;
+}
+
+.fam-friends figure {
+    margin-left: 50px;
+}
+
+.strengths h3, .self-improvements h3, .strengths p, .self-improvements p {
+    margin-bottom: 10px;
+}
+
+/* education */
+.post-secondary {
+    margin: 80px 80px 20px 120px;
+}
+
+table, th, td {
+    text-align: center;
+    border: 1px solid black; /* 1px solid border around the table */
+}
+
+.secondary-school, .primary-school {
+    margin: 0 80px 20px 120px;
+}
+
+.photo-and-subjects, .academic-awards, .sec-cca-content, .sec-cca-achievements-content, .primary-school-content {
+    display: flex;
+    align-items: flex-start;
+}
+
+.sec-subject-content {
+    margin-left: 100px;
+}
+
+.academic-awards, .sec-cca, .sec-cca-achievements {
+    margin-top: 20px;
+}
+
+.academic-awards-content {
+    margin-right: 50px;
+}
+
+.sec-cca-content {
+    margin-top: 10px;
+}
+
+.sec-cca-photo {
+    margin-right: 50px;
+}
+
+.sec-cca-achievements-text {
+    margin-right: 20px;
+}
+
+.pri-subject-details, .pri-cca-details, .pri-cca-achievements {
+    margin-right: 50px;
+    flex: 1; /* allow items to grow and shrink equally to share space evenly */
+}
+
+/* hobbies */
+.first-hobby {
+    margin: 80px 80px 20px 120px;
+}
+
+.first-hobby-content, .second-hobby-content, .third-hobby-content {
+    display: flex;
+    align-items: flex-start;
+}
+
+.first-hobby-text, .second-hobby-text, .third-hobby-text {
+    flex: 1;
+    margin-top: 20px;
+    margin-right: 30px;
+}
+
+.first-hobby-photos {
+    margin-top: 10px;
+}
+
+.second-hobby, .third-hobby {
+    margin: 0 80px 20px 120px;
+}
+
+.second-hobby figure {
+    text-align: center; /* center content inside figure */
+}
+
+.third-hobby-text {
+    margin-top: 0;
+}
+
+.third-hobby-video {
+    vertical-align: top;
+    position: relative;
+    overflow: hidden;
+    width: 65%;
+    padding-top: 36.56%; /* 16:9 aspect ratio, 9 divide by 16 times 65% = 36.56%*/ 
+}
+
+.third-hobby-video iframe { /*iframe to fit container with full height and full width */
+    position: absolute;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    right: 0;
+    width: 100%;
+    height: 100%;
+}
+
+@media (max-width: 1279px) { /* if width < 1280px */
+    header {
+        display: grid; /* uses grid */
+        grid-template-rows: auto auto; /* create 2 rows with auto height */
+        align-items: center;
+        justify-content: center;
+    }
+    .logo {
+        text-align: center;
+    }  
+    .navbar a {
+        margin: 2em; /* change all margin to 2em */
+    }
+
+    h1 {
+        font-size: 1.9em;
+    } 
+
+    h2, summary {
+        font-size: 1.6em;
+    }
+
+    h3 {
+        font-size: 1.3em;
+    }
+
+    p, li, figcaption{
+        font-size: 1.1em;
+    }
+
+    .home-content {
+        margin: 0 40px 0 0;
+    }
+
+    .home-content h2 {
+        font-size: 1.9em;
+    }
+
+    .home-img img {
+        margin: 0 0 0 20px;
+    }
+
+    .aboutme-body, .education-body, .hobbies-body {
+        flex-direction: row-reverse; /* reverse position of items horizontally (right to left) */
+    }
+
+    aside {
+        margin-top: 60px;
+        overflow: hidden; /* prevent content from spilling outside container */
+        white-space: normal; /* allows text to wrap */
+        word-wrap: break-word; /*break long words to prevent overflowing outside container */
+    } 
+
+    footer {
+        margin: 0 20px 0 40px;
+    }
+
+    /* about me */
+    .intro {
+        margin: 60px 20px 20px 40px;
+    }
+
+    .intro img {
+        margin-right: 50px;
+    }
+
+    .inspiration, .fam-friends, .s-and-si{
+        margin: 0px 20px 20px 40px;
+    }
+
+    .inspiration p {
+        margin-left: 10px;
+    }
+
+    .fam-friends figure {
+        margin: 0;
+    }
+
+    .strengths h3, .self-improvements h3, .strengths p, .self-improvements p {
+        margin-bottom: 10px;
+    }
+
+    /* education */
+    .post-secondary {
+        margin: 60px 20px 20px 40px;
+    }
+
+    .secondary-school, .primary-school {
+        margin: 0 20px 20px 40px;
+    }
+
+    /* hobbies */
+    .first-hobby {
+        margin: 60px 20px 20px 40px;
+    }
+
+    .second-hobby, .third-hobby {
+        margin: 0 20px 20px 40px;
+    }
+}
+
+@media (max-width: 768px) { /* if width <= 768px */
+
+    header {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        order: -2; /* change order of header to be lowest */
+    }
+    .navbar {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    .navbar a {
+        width: 100%;
+        text-align: center;
+        margin: 0;
+    }
+    
+    h1 {
+        font-size: 1.6em;
+    } 
+
+    h2, summary {
+        font-size: 1.4em;
+    }
+
+    h3 {
+        font-size: 1.2em;
+    }
+
+    p, li, figcaption{
+        font-size: 1em;
+    }
+
+    .home {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .home-img, .home-content {
+        flex: 100%;
+        text-align: center;
+        margin: 20px 20px 0 20px;
+    }
+
+    .home-img img {
+        margin: auto;
+    }
+
+    .home-content h2 {
+        font-size: 1.6em;
+        text-align: center;
+    }
+
+    aside {
+        margin-top: 0;
+        order: -1; /* change order of aside to second-lowest to appear in front of main content */
+        flex: 100%;
+    }
+    
+    footer {
+        margin: 0px 20px 20px 20px;
+    }
+
+    /* about me */
+    .intro {
+        margin: 40px 20px 20px 20px;
+    }
+
+    .intro-content, .inspiration-content, .fam-friends-content {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .intro-text {
+        display: flex;
+        flex-direction: column;
+        text-align: center;
+        flex: 100%;
+    }
+
+    .intro img {
+        max-width: 100%;
+        height: 200px;
+    }
+
+    .inspiration, .fam-friends, .s-and-si{
+        margin: 0px 20px 20px 20px;
+    }
+
+    .inspiration p {
+        margin: 0; 
+        text-align: center;
+    }
+
+    .fam-friends figure {
+        margin: 0; /* centers element horizontally and vertically */
+    }
+
+    .strengths h3, .self-improvements h3, .strengths p, .self-improvements p {
+        margin-bottom: 10px;
+    }
+
+    /* education */
+
+    .photo-and-subjects, .academic-awards, .sec-cca-content, .sec-cca-achievements-content, .primary-school-content {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .primary-school-content {
+        align-items: flex-start;
+    }
+
+    .post-secondary {
+        margin: 40px 20px 20px 20px;
+    }
+
+    .secondary-school, .primary-school {
+        margin: 0 20px 20px 40px;
+    }
+
+    /* hobbies */
+    .first-hobby-content, .second-hobby-content, .third-hobby-content {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .first-hobby {
+        margin: 40px 20px 20px 20px;
+    }
+
+    .second-hobby, .third-hobby {
+        margin: 0 20px 20px 20px;
+    }
+}

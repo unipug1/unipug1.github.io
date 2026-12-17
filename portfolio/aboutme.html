@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+    
+<head>
+    <title>About Me</title>
+    <!-- linking to external stylesheet for custom styles-->
+    <link href="css/style.css" type="text/css" rel="stylesheet">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+
+<!-- applying specific styles to the body -->
+<body class="aboutme-body">
+
+    <!-- about me page header -->
+    <header>
+        <h1 class="logo">Sze Yee</h1>
+
+        <nav class="navbar">
+            <a href="index.html">Home</a>
+            <a href="aboutme.html" class="active">About Me</a>
+            <a href="education.html">Education</a>
+            <a href="hobbies.html">Hobbies</a>
+        </nav>
+    </header>
+
+    <!-- main content for about me page -->
+    <main class="aboutme-main">
+        <!-- introduction section -->
+        <section class="intro">
+            <h2 id="intro">Introduction</h2>
+            <div class="intro-content">
+                <div class="intro-text">
+                    <h3>Hi there!</h3>
+                    <p>I'm Sze Yee (资颐), currently a Year 1 Polytechnic student at NYP with a great interest in STEM and game development. My dream is to work in the game or technology industry.</p>
+                </div>
+                <!-- responsive image for profile pic 2 using srcset and sizes -->
+                <img srcset="images/pfp2_small.jpg 400w, images/pfp2_big.jpg 500w" sizes="(max-width: 768px) 200px, 250px" src="images/pfp2_big.jpg" alt="My Profile Pic" title="PFP">
+            </div>
+        </section>
+        <!-- inspiration section -->
+        <section class="inspiration">
+            <h2 id="inspirations">Inspirations</h2>
+            <div class="inspiration-content">
+                <figure>
+                    <img src="images/grandma.jpg" height="250" alt="my grandma" title="my grandma">
+                    <figcaption>My grandma!</figcaption>
+                </figure>
+                <p>My first inspiration stems from my parents and my grandma. They have always been there for me, supporting me through my ups and downs. My second inspiration comes from all the women who have made a significant impact and paved the way for others in the field of STEM.</p>
+            </div>
+        </section>
+        <!-- family and friends section -->
+        <section class="fam-friends">
+            <h2 id="friendsfamily">My Family & Friends</h2>
+            <div class="fam-friends-content">
+                <!-- family pic with caption -->
+                <figure>
+                    <img src="images/family.jpg" height="250" alt="My family" title="My family">
+                    <figcaption>My Family!</figcaption>
+                </figure>
+                <!-- friends pic with caption -->
+                <figure>
+                    <img src="images/friends.jpg" height="250" alt="My friends" title="My friends">
+                    <figcaption>My Amazing Friends!</figcaption>
+                </figure>
+            </div>
+        </section>
+        <!-- strengths and self-improvements section -->
+        <section class="s-and-si">
+            <h2 id="strengthsandselfimprovements">My Strengths & Self-improvements</h2>
+            <article class="strengths">
+                <!-- strengths -->
+                <h3>My Strengths:</h3>
+                <p>Creative and adaptable, I strive on challenges and excel in problem-solving. With a growth mindset, I continuously seek improvment in all I do. As a team player, I work well with others and foster a collaborative environment. Through the years, I have shown myself as a resilient person who is ready to take on any challenges.</p>
+            </article>
+            <article class="self-improvements">
+                <!-- self-improvements -->
+                <h3>My Self Improvements:</h3>
+                <p>I sometimes struggle with time manangement due to my involvement in various activities and interests, leading me to feel burnt out. However, I am actively working on improving my time management skills by creating timetables and setting deadlines. While I excel in small group interactions, presenting in front of a larger audience makes me nervous. To address this, I seek opportunities to practice and improve my public speaking skills. This involves participating in school events like when I was asked to speak to Sec1s during CCA briefing on behalf of my CCA.</p>
+            </article>
+        </section>
+    </main>
+
+    <aside>
+        <!-- sidebar using dropdown menu -->
+        <details>
+            <summary>Content</summary>
+            <ul>
+                <li><a href="#intro">Introduction</a></li>
+                <li><a href="#inspirations">Inspirations</a></li>
+                <li><a href="#friendsfamily">My family and friends</a></li>
+                <li><a href="#strengthsandselfimprovements">My strengths and self-improvements</a></li>
+            </ul>
+        </details>
+    </aside>
+
+    <footer>
+        <!-- footer for education page with social links & internal hyperlinks to about me & hobbies page -->
+        <a href="https://www.instagram.com/sz3y33/" target="_blank" class="social-icon">
+            <!-- instagram icon from flaticon with height, alt, title attributes -->
+            <img src="images/instagram.png" height="30"
+            alt="insta icon" title="insta">
+        </a>
+        <a href="mailto:wongszeyee2008@gmail.com" class="social-icon">
+            <!-- gmail icon from flaticon with height, alt, title attributes -->
+            <img src="images/gmail_icon.png" height="30"
+            alt="gmail icon" title="gmail">
+        </a>
+        <p>&copy;2025 Sze Yee (资颐) Portfolio</p>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Index</title>
+    <!-- linking to external stylesheet for custom styles-->
+    <link href="css/style.css" type="text/css" rel="stylesheet">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+
+<body>
+
+    <header>
+        <!-- header with name as logo and relative links to other pages -->
+        <h1 class="logo">Sze Yee</h1>
+
+        <nav class="navbar">
+            <a href="index.html" class="active">Home</a>
+            <a href="aboutme.html">About Me</a>
+            <a href="education.html">Education</a>
+            <a href="hobbies.html">Hobbies</a>
+        </nav>
+    </header>
+
+    <!-- main content for homepage -->
+    <main>
+        <section class="home">
+            <div class="home-img">
+                <!-- responsive image for profile pic 1 using srcset and sizes -->
+                <img srcset="images/pfp_small.jpg 200w, images/pfp_medium.jpg 300w, images/pfp_big.jpg 450w" sizes="(max-width: 768px) 200px, (max-width: 1279px) 300px, 450px" src="images/pfp_big.jpg" alt="My Profile Pic" title="PFP">
+            </div>
+            <div class="home-content">
+                <!-- short introduction -->
+                <h2>Hi! I'm Sze Yee (资颐).</h2>
+                <h3>An upcoming game developer who hopes to create both enjoyable and educational games.</h3>
+                <!-- social links -->
+                <h3>Instagram: <a href="https://www.instagram.com/sz3y33/" target="_blank">@sz3y33</a></h3>
+                <h3>Email: <a href="mailto:wongszeyee2008@gmail.com">wongszeyee2008@gmail.com</a></h3>
+            </div>
+        </section>
+    </main>
+
+</body>
+</html>
